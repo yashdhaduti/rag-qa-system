@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+
+numpy
+faiss-cpu
+torch
+transformers
+sentence-transformers
+langchain-text-splitters
